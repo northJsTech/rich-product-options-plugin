@@ -1,0 +1,14 @@
+{
+  "name": "north-js-tech",
+  "description": "Shopify app connectors by North JS Tech",
+  "owner": {
+    "name": "North JS Tech"
+  },
+  "plugins": [
+    {
+      "name": "rich-product-options",
+      "source": "./claude-plugin",
+      "description": "Create, price, audit and publish Shopify product options with the Rich Product Options app. Sign in with Shopify; no token needed."
+    }
+  ]
+}

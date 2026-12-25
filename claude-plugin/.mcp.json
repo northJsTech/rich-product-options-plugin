@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rich-product-options": {
+      "type": "http",
+      "url": "https://productoptions.northjstech.com/mcp"
+    }
+  }
+}

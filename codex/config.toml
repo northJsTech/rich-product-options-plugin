@@ -1,0 +1,4 @@
+# Add to ~/.codex/config.toml, then run: codex mcp login rich-product-options
+# No browser? Add: bearer_token_env_var = "RPO_TOKEN"
+[mcp_servers.rich-product-options]
+url = "https://productoptions.northjstech.com/mcp"

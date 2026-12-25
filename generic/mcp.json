@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "rich-product-options": {
+      "type": "http",
+      "url": "https://productoptions.northjstech.com/mcp",
+      "headers": {
+        "Authorization": "Bearer rpo_pat_REPLACE_WITH_YOUR_TOKEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rich-product-options": {
+      "httpUrl": "https://productoptions.northjstech.com/mcp",
+      "timeout": 60000
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "rich-product-options",
+  "displayName": "Rich Product Options",
+  "version": "2.0.0",
+  "description": "Create, price, audit and publish Shopify product options (Rich Product Options app) from prompts: option sets, add-on pricing, conditional logic, templates, V2 price formulas, quantity tiers, personalizer and designs.",
+  "author": {
+    "name": "North JS Tech",
+    "url": "https://productoptions.northjstech.com"
+  },
+  "homepage": "https://productoptions.northjstech.com",
+  "license": "UNLICENSED",
+  "keywords": ["shopify", "product-options", "mcp", "pricing"]
+}
