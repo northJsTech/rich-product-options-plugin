@@ -8,6 +8,6 @@
     "url": "https://productoptions.northjstech.com"
   },
   "homepage": "https://productoptions.northjstech.com",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "keywords": ["shopify", "product-options", "mcp", "pricing"]
 }
